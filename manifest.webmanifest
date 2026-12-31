@@ -1,0 +1,31 @@
+{
+ "name": "ひつじ富士登山 2027",
+ "short_name": "ひつじ登山",
+ "description": "記録した分だけ、ひつじが富士山を登る毎日記録アプリ",
+ "lang": "ja",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#ffccd6",
+ "theme_color": "#ffccd6",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
